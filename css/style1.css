@@ -1,0 +1,22 @@
+body{
+    background-color: chartreuse;
+}
+h1{
+    color: red;
+
+}
+h2{
+    font-family: 'Times New Roman', Times, serif;
+}
+p{
+    background-color: yellow;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+.prueba{
+    background-color: cyan;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
